@@ -74,7 +74,7 @@ projects:
     description: >
       Self-hosted Proxmox homelab provisioned with Terraform and configured with Ansible,
       including a highly available k3s cluster, Tailscale-only access, monitoring, media,
-      and services like Vaultwarden, Authentik SSO, Jupyter, and Garage S3. ArgoCD deploys
+      and services like Vaultwarden, Authentik SSO, and Garage S3. ArgoCD deploys
       the cluster from a separate GitOps repository, while a self-hosted GitHub Actions runner
       plans and applies Terraform changes with automated security scans. Repositories are private for now.
     technologies:
@@ -112,7 +112,7 @@ projects:
           G["argocd-gitops<br/>private repo"]
           AR["ArgoCD"]
           AS["ApplicationSet"]
-          APPS["Services<br/>Vaultwarden · Authentik<br/>Jupyter · Garage S3"]
+          APPS["Services<br/>Vaultwarden · Authentik<br/>Garage S3"]
         end
 
         subgraph Ops["Access and observability"]
